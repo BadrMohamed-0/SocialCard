@@ -1,0 +1,112 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --backgroundColor: #141414;
+    --boxColor: #1f1f1f;
+    --linkColor: #333333;
+    --accentColor: #c5f82a;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--backgroundColor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+}
+
+.card {
+    background-color: var(--boxColor);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 380px;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 24px;
+}
+
+.titles {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.name {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.location {
+    color: var(--accentColor);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.disc h6 {
+    color: white;
+    font-weight: 400;
+    font-size: 14px;
+    margin-bottom: 24px;
+    opacity: 0.8;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.links {
+    background-color: var(--linkColor);
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    border: none;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+.links:nth-child(1):hover {
+    background: linear-gradient(135deg, #434343 0%, #000000 100%);
+    transform: scale(1.05);
+}
+
+.links:nth-child(2):hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #1877f2 0%, #0652b5 100%);
+}
+
+.links:nth-child(3):hover {
+    transform: scale(1.05);
+    background: linear-gradient( 135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.links:nth-child(4):hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #0077b5 0%, #00a0dc 100%);
+}
+
+.links:nth-child(5):hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #333333 0%, #000000 100%);
+}
